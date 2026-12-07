@@ -25,8 +25,6 @@ The modern and 16-bit DOS patcher versions have been tested against both the v1.
 
 The patcher contains no original game data.
 
-====
-
 ## How it Works
 
 #### Update "function 6"
